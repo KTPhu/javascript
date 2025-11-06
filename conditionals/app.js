@@ -56,9 +56,24 @@ function subtract(num1, num2){
 }
 
 const difference = subtract(100, 1)
-console.log(difference)
+// console.log(difference)
 
 const exponent = (num1, num2) => {
     return num1**num2
 }
-console.log( exponent(3, 2) )
+// console.log( exponent(3, 2) )
+
+function nonnegative(num){  
+    if (num >=0){
+        return num
+    }
+    // reutrn num
+    if (num < 0){
+        return -num 
+        
+    }  
+}
+
+console.log( nonnegative(-3) )
+
+
